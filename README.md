@@ -1,4 +1,6 @@
-# README
+# VGG6 CIFAR-10 Training Project
+
+This project implements a modular training pipeline for the VGG6 convolutional neural network on the CIFAR-10 dataset using PyTorch and Weights & Biases (W&B).
 
 ## Below tools used with it's versions
 
@@ -24,6 +26,39 @@ After identifying the best-performing models from these combinations, additional
 
 ## How to Run
 
-1. Ensure all required tools and dependencies are installed.
-2. Execute the script: cs24m503_vgg6.py
+## 📁 Project Structure
+
+- `model.py` – Defines the VGG6 architecture and layer construction.
+- `data.py` – Loads and augments CIFAR-10 dataset.
+- `evaluate.py` – Contains evaluation logic to compute accuracy.
+- `train.py` – Training loop and optimizer setup.
+- `sweep.py` – W&B sweep configuration and execution.
+- `cs24m503_vgg6.py` – Contains full code and can be use as a back up option.
+
+## 🛠️ Installation
+
+```bash
+# Clone the repository
+https://github.com/ajayDahiya93/deep_learning_assignment_1.git
+cd deep_learning_assignment_1
+
+# Create virtual environment (optional)
+python -m venv venv
+source venv/bin/activate  # On Windows use venv\Scriptsctivate
+
+# Install dependencies
+pip install torch torchvision wandb
+```
+
+## 🚀 Running Training
+
+To run a single training job:
+```bash
+python train.py
+```
+
+To run a W&B sweep:
+```bash
+python sweep.py
+```
 
