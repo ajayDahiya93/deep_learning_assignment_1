@@ -62,3 +62,6 @@ To run a W&B sweep:
 python sweep.py
 ```
 
+## 📥 Model Download Note
+**Note:** The model was re-run using the best configuration to download the final weights. In the second run, it achieved a validation accuracy of 87.34%. This trained model has been saved and uploaded to the GitHub repository for reference and reproducibility.
+
